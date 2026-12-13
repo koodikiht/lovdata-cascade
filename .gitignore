@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+data/raw/
+models/
+artifacts/
+*.gguf
+*.onnx
+*.safetensors
+*.bin
+*.tar.gz
+*.tar.bz2
+.DS_Store

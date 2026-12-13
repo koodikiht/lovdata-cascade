@@ -1,0 +1,11 @@
+{
+  "base_model": "unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit",
+  "train_rows": 987,
+  "canary_rows": 10,
+  "b0_eval_seconds": 0.0,
+  "train_seconds": 607.0,
+  "train_loss": 0.4821,
+  "s2_eval_seconds": 272.9,
+  "canary_leaked": 0,
+  "gguf_exported": false
+}

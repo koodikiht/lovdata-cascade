@@ -1,0 +1,111 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "gjeldende-lover.tar.bz2",
+      "relative_path": "data/raw/gjeldende-lover.tar.bz2",
+      "sha256": "6045cfd36daaffd6e865ce255e1252d4860be9bf56712800a7a64b67ed27546f",
+      "bytes": 5814338,
+      "source": "https://api.lovdata.no/v1/publicData/get/gjeldende-lover.tar.bz2",
+      "created_utc": "2026-12-13T09:37:06.045184+00:00"
+    },
+    {
+      "artifact_id": "gjeldende-sentrale-forskrifter.tar.bz2",
+      "relative_path": "data/raw/gjeldende-sentrale-forskrifter.tar.bz2",
+      "sha256": "4b16be42e7eb27bbcd6b36490f3fc3bbe860ed23fad51dab373f9f7a01011d4d",
+      "bytes": 21617026,
+      "source": "https://api.lovdata.no/v1/publicData/get/gjeldende-sentrale-forskrifter.tar.bz2",
+      "created_utc": "2026-12-13T09:37:06.045184+00:00"
+    },
+    {
+      "artifact_id": "eu-ai-act-32024R1689.xhtml",
+      "relative_path": "data/raw/eu-ai-act-32024R1689.xhtml",
+      "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "bytes": 1262391,
+      "source": "https://publications.europa.eu/resource/celex/32024R1689",
+      "created_utc": "2026-12-13T09:37:06.045184+00:00"
+    },
+    {
+      "artifact_id": "corpus_articles.jsonl",
+      "relative_path": "data/processed/corpus_articles.jsonl",
+      "sha256": "2e2bdd93953b33793fff059e48564095c745501e6f257da595664a0b93ecae27",
+      "bytes": 1086025,
+      "source": "src/parse_corpus.py",
+      "created_utc": "2026-12-13T09:37:06.045184+00:00"
+    },
+    {
+      "artifact_id": "train.jsonl",
+      "relative_path": "data/processed/train.jsonl",
+      "sha256": "c3877e1d6ec175307fdf745f8dc0ec024cb60e350ed4b0e397dc925f5d26e1af",
+      "bytes": 2036613,
+      "rows": 987,
+      "source": "src/build_dataset.py",
+      "created_utc": "2026-12-13T09:42:51.470169+00:00"
+    },
+    {
+      "artifact_id": "val_calib.jsonl",
+      "relative_path": "data/processed/val_calib.jsonl",
+      "sha256": "827b874719923aa6228532067e2212ab963f2ea95eb7a20d756ac0feb83abe78",
+      "bytes": 499449,
+      "rows": 240,
+      "source": "src/build_dataset.py",
+      "created_utc": "2026-12-13T09:42:51.470169+00:00"
+    },
+    {
+      "artifact_id": "golden_v1.jsonl",
+      "relative_path": "data/processed/golden_v1.jsonl",
+      "sha256": "0c0f74d5097a23fa80946ece0b76a35ffa35797587a9011d4ce73e43c31583db",
+      "bytes": 709806,
+      "rows": 367,
+      "source": "src/build_dataset.py",
+      "created_utc": "2026-12-13T09:42:51.470169+00:00"
+    },
+    {
+      "artifact_id": "stage1_mmbert_onnx_int8",
+      "relative_path": "models/stage1/mmbert_base_onnx_int8/model_int8.onnx",
+      "sha256": "11cbde81f73e8b623c6c548fa43c060ba70846032dbe60b66b4fb150d8800ccf",
+      "bytes": 308510862,
+      "source": "train_stage1.py",
+      "created_utc": "2026-12-13T10:28:06.004650+00:00"
+    },
+    {
+      "artifact_id": "stage1_calibration",
+      "relative_path": "models/stage1/calibration.json",
+      "sha256": "a5d68141946ffaa001bfb03227698bf442e1e1f18c81bc084bb77393dbfddf2b",
+      "bytes": 301,
+      "source": "train_stage1.py",
+      "created_utc": "2026-12-13T10:28:06.004650+00:00"
+    },
+    {
+      "artifact_id": "stage2_qwen3_lora_adapter",
+      "relative_path": "models/stage2/lora_adapter/adapter_model.safetensors",
+      "sha256": "89a9c171220b4cb31368534a9f94c6d21780a7b3f197f5a5df20b63505bf6af1",
+      "bytes": 132187888,
+      "source": "train_stage2.py",
+      "created_utc": "2026-12-13T10:28:06.004650+00:00"
+    },
+    {
+      "artifact_id": "tokenizer_fertility.json",
+      "relative_path": "eval/tokenizer_fertility.json",
+      "sha256": "bec4570a840c6c13e246c0f617b11a8e98edf3f84ab669d21664e5162b6ca9e0",
+      "bytes": 2024,
+      "source": "bench_tokenizer.py",
+      "created_utc": "2026-12-13T10:28:06.004650+00:00"
+    },
+    {
+      "artifact_id": "canary_probe.json",
+      "relative_path": "eval/canary_probe.json",
+      "sha256": "076a1884a15f008bc4599f751d33496d937bfbc962e172acd106a6235306f85c",
+      "bytes": 2060,
+      "source": "train_stage2.py",
+      "created_utc": "2026-12-13T10:28:06.004650+00:00"
+    },
+    {
+      "artifact_id": "eval_report.json",
+      "relative_path": "eval/eval_report.json",
+      "sha256": "b4185161c29fb9cc32a54075debf05ea3aaebbeeaf2927675a95ac443c8aa526",
+      "bytes": 4802,
+      "source": "eval_cascade.py",
+      "created_utc": "2026-12-13T10:28:06.004650+00:00"
+    }
+  ]
+}

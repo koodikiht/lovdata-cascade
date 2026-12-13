@@ -1,0 +1,70 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-13T10:28:06.004650+00:00",
+    "component": {
+      "type": "application",
+      "name": "lovdata-cascade",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "machine-learning-model",
+      "name": "jhu-clsp/mmBERT-base",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "name": "ltg/norbert4-base",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "name": "Qwen/Qwen3-4B-Instruct-2507",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "name": "Lovdata Public Data (NLOD 2.0)",
+      "licenses": [
+        {
+          "license": {
+            "name": "NLOD-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "name": "EU AI Act Regulation 2024/1689 (CELLAR)",
+      "licenses": [
+        {
+          "license": {
+            "id": "CC-BY-4.0"
+          }
+        }
+      ]
+    }
+  ]
+}

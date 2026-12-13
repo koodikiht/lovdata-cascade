@@ -1,0 +1,72 @@
+{
+  "nb_docs": 371,
+  "en_docs": 114,
+  "models": {
+    "jhu-clsp/mmBERT-base": {
+      "norwegian_bokmal": {
+        "mean_tokens_per_word": 1.9534,
+        "p95_tokens_per_word": 2.28,
+        "mean_tokens_per_char": 0.2716,
+        "unk_rate": 0.0,
+        "p95_doc_tokens": 1004,
+        "trunc_rate_512": 0.1105,
+        "trunc_rate_1024": 0.0431,
+        "trunc_rate_2048": 0.0027
+      },
+      "eu_ai_act_en": {
+        "mean_tokens_per_word": 1.2875,
+        "p95_tokens_per_word": 1.6486,
+        "mean_tokens_per_char": 0.2016,
+        "unk_rate": 0.0,
+        "p95_doc_tokens": 725,
+        "trunc_rate_512": 0.4035,
+        "trunc_rate_1024": 0.0,
+        "trunc_rate_2048": 0.0
+      }
+    },
+    "ltg/norbert4-base": {
+      "norwegian_bokmal": {
+        "mean_tokens_per_word": 1.4272,
+        "p95_tokens_per_word": 1.7174,
+        "mean_tokens_per_char": 0.1989,
+        "unk_rate": 0.0,
+        "p95_doc_tokens": 749,
+        "trunc_rate_512": 0.0755,
+        "trunc_rate_1024": 0.0135,
+        "trunc_rate_2048": 0.0
+      },
+      "eu_ai_act_en": {
+        "mean_tokens_per_word": 1.4677,
+        "p95_tokens_per_word": 1.8333,
+        "mean_tokens_per_char": 0.2296,
+        "unk_rate": 0.0,
+        "p95_doc_tokens": 802,
+        "trunc_rate_512": 0.4035,
+        "trunc_rate_1024": 0.0,
+        "trunc_rate_2048": 0.0
+      }
+    },
+    "Qwen/Qwen3-4B-Instruct-2507": {
+      "norwegian_bokmal": {
+        "mean_tokens_per_word": 2.347,
+        "p95_tokens_per_word": 2.8122,
+        "mean_tokens_per_char": 0.3255,
+        "unk_rate": 0.0,
+        "p95_doc_tokens": 1228,
+        "trunc_rate_512": 0.1429,
+        "trunc_rate_1024": 0.0647,
+        "trunc_rate_2048": 0.0054
+      },
+      "eu_ai_act_en": {
+        "mean_tokens_per_word": 1.2822,
+        "p95_tokens_per_word": 1.6216,
+        "mean_tokens_per_char": 0.2008,
+        "unk_rate": 0.0,
+        "p95_doc_tokens": 718,
+        "trunc_rate_512": 0.4035,
+        "trunc_rate_1024": 0.0,
+        "trunc_rate_2048": 0.0
+      }
+    }
+  }
+}
