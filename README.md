@@ -122,6 +122,7 @@ Known limits:
 - Holdout scenarios were synthesized from real Lovdata and CELLAR articles (`train`: 987, `val_calib`: 240, `golden_v1`: 367 after MinHash dedup and chapter split). Noisy internal PDF/Word exports will drop baseline `F2` until domain lawyers annotate edge cases (`Cohen's kappa >= 0.80`).
 - `golden_v1` holds `24.5%` out-of-scope rows, so Stage 1 auto-passed `25.3%` (`1.34x` compute cut). Routine internal streams (70% to 85% out-of-scope) skip far more GPU calls.
 - Under `SFTTrainer`, `Qwen3-4B` emits a leading `</tool_call>` template tag before `{...}`. `src/eval_cascade.py` strips leading template tags before strict Pydantic validation (no regex JSON repair).
+- Untuned `B0` was evaluated without constrained decoding to measure raw model instruction adherence against `S2` under identical generation settings (`temperature=0.0`, `do_sample=False`). Even when `B0` emits valid JSON, it still misclassifies out-of-scope statutes such as `Matloven` as `Kraftberedskapsforskriften` violations rather than abstaining.
 
 ## Quickstart (offline CPU check)
 
@@ -147,6 +148,10 @@ uv run --with pydantic --with scikit-learn --with numpy python src/eval_cascade.
 ```
 
 </details>
+
+## Production and air-gapped deployment
+
+[KoodiKiht OÜ](https://koodikiht.dev) builds custom air-gapped micro-LLM compliance and triage cascades (`ONNX INT8` CPU gates, `QLoRA` adapters, frozen holdout evaluation, and `CycloneDX` SBOMs) trained on internal corpora without external API egress. Contact: `contact@koodikiht.dev` or [koodikiht.dev](https://koodikiht.dev).
 
 ## License
 
